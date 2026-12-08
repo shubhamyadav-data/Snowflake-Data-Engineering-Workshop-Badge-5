@@ -1,5 +1,4 @@
-
-# Snowflake-Based Event-Driven Data Pipeline
+# Data Engineering Workshop (Badge 5)
 
 ## Project Overview
 
